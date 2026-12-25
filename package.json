@@ -1,0 +1,12 @@
+{
+  "name": "zatu-alniqab",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy", "test": "node test/store.mjs" },
+  "devDependencies": { "wrangler": "4.177.0" },
+  "cloudflare": {
+    "bindings": {
+      "ADMIN_PASSWORD": { "description": "الباسورد اللي هتدخل بيه تعدّل الأسعار والمنتجات. اختار باسورد جديد من ٨ حروف أو أكتر، واديه بس للي هيعدّل معاك." }
+    }
+  }
+}

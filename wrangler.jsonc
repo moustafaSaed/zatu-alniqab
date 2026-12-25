@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zatu-alniqab",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "assets": { "directory": "./public" },
+  // The deploy button makes the database and fills in its id; the tables are made on the first visit.
+  "d1_databases": [{ "binding": "DB", "database_name": "zatu-alniqab-db", "database_id": "e3694adc-bbbd-47af-bf63-2c3d38fce620" }],
+  "ratelimits": [{ "name": "LOGIN_LIMIT", "namespace_id": "1001", "simple": { "limit": 8, "period": 60 } }],
+  "observability": { "enabled": true, "traces": { "enabled": true, "head_sampling_rate": 0.05 } }
+}
